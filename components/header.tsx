@@ -2,6 +2,7 @@
 
 import { Button } from "@/components/ui/button"
 import Link from "next/link"
+import Image from "next/image"
 import { Menu, X } from "lucide-react"
 import { useState } from "react"
 
@@ -26,10 +27,20 @@ export default function Header() {
         <div className="flex items-center gap-8">
           <Link
             href="/"
-            className="text-2xl font-bold text-foreground hover:text-primary transition"
+            className="flex items-center gap-2 hover:opacity-80 transition"
             aria-label="Dream State AI Home"
           >
-            Dream State AI
+            {/* Logo Icon */}
+            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-primary to-accent flex items-center justify-center shadow-lg">
+              <span className="text-primary-foreground font-bold text-lg">DS</span>
+            </div>
+            {/* Logo Text */}
+            <div className="hidden sm:flex flex-col">
+              <span className="text-xl font-bold leading-tight">
+                <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">Dream State</span>
+              </span>
+              <span className="text-xs text-muted-foreground font-medium tracking-wider">AI SOLUTIONS</span>
+            </div>
           </Link>
 
           {/* Desktop navigation */}

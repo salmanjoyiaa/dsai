@@ -34,7 +34,18 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-5 gap-8 mb-12">
           {/* Brand */}
           <div className="md:col-span-1">
-            <h3 className="font-bold text-lg text-foreground mb-4">Dream State AI</h3>
+            {/* Logo */}
+            <div className="flex items-center gap-2 mb-4">
+              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-primary to-accent flex items-center justify-center shadow-lg">
+                <span className="text-primary-foreground font-bold text-lg">DS</span>
+              </div>
+              <div className="flex flex-col">
+                <span className="text-lg font-bold leading-tight">
+                  <span className="bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">Dream State</span>
+                </span>
+                <span className="text-[10px] text-muted-foreground font-medium tracking-wider">AI SOLUTIONS</span>
+              </div>
+            </div>
             <p className="text-sm text-muted-foreground leading-relaxed">
               Building intelligent AI systems that drive real business results. Trusted by industry leaders.
             </p>
